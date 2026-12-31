@@ -13,7 +13,7 @@
       property="og:description"
       content="Convierto datos desordenados en información para la toma de decisiones. Productos de datos de punta a punta."
     />
-    <meta property="og:image" content="https://rodrigoschmitz1.github.io/img/changuito-portada.png" />
+    <meta property="og:image" content="https://rodrigoschmitz1.github.io/img/app-inicio.png" />
     <meta property="og:url" content="https://rodrigoschmitz1.github.io/" />
     <meta property="og:type" content="website" />
     <link rel="icon" href="img/favicon.svg" type="image/svg+xml" />
@@ -29,8 +29,7 @@
     <!--
       COMO SUMAR UN PROYECTO
       1. Copiar el bloque <article class="proyecto"> de Changuito.
-      2. Cambiar textos, cifras y links. Las capturas van en img/, de 1440 px de
-         ancho (la principal 1440x900).
+      2. Cambiar textos, cifras y links. Las capturas van en img/, verticales, de celular (780x1688).
       3. Borrar una de las tarjetas "proximo".
       El orden en la pagina es el orden de lectura: arriba, el que mas querés
       que vean.
@@ -67,8 +66,8 @@
             <p class="tipo"><span class="vivo" aria-hidden="true"></span>En producción · se actualiza todos los días</p>
             <h3 id="changuito">Changuito</h3>
             <p class="que-es">
-              Cuánto cuestan las cosas en los supermercados de la Argentina, hoy: las promos en un mapa, tu compra
-              del mes cotizada en tu zona, qué cadena es más barata y cuánto subieron los precios.
+              Una app para celular que dice dónde conviene hacer la compra: ofertas cerca, tu lista cotizada súper
+              por súper, el carrito cargado en la web del súper, tus gastos del mes y lo que comés.
             </p>
             <p class="acciones">
               <a class="boton principal" href="https://precios-sepa-api-803135877045.us-central1.run.app" target="_blank" rel="noreferrer">Ver el sitio</a>
@@ -83,65 +82,54 @@
               <dd>de precios procesados por día</dd>
             </div>
             <div>
-              <dt>230+</dt>
+              <dt>2.900+</dt>
               <dd>tests automáticos sobre los datos y el código</dd>
             </div>
             <div>
               <dt>$0</dt>
-              <dd>de costo mensual, por diseño</dd>
+              <dd>de costo en BigQuery, por diseño</dd>
             </div>
           </dl>
         </header>
 
-        <div class="galeria">
-          <a class="captura" href="https://precios-sepa-api-803135877045.us-central1.run.app" target="_blank" rel="noreferrer" aria-label="Abrir Changuito en una pestaña nueva">
-            <span class="barra" aria-hidden="true"><i></i><i></i><i></i><b>Las cifras del día</b></span>
-            <img
-              src="img/changuito-portada.png"
-              alt="Changuito: la portada con el buscador, cuánto varía la Coca Cola zero según la cadena, la cadena más barata en más categorías, lo que más subió en el mes y cuánto se ahorra eligiendo dónde comprar la canasta básica"
-              width="1650"
-              height="1032"
-            />
-          </a>
-          <ul class="miniaturas">
-            <li>
-              <a class="captura" href="https://precios-sepa-api-803135877045.us-central1.run.app/quien-gana" target="_blank" rel="noreferrer">
-                <span class="barra" aria-hidden="true"><i></i><i></i><i></i><b>Más barato: el mapa del mercado</b></span>
-                <img
-                  src="img/changuito-mas-barato.png"
-                  alt="Más barato: la cadena que gana en más categorías y un mapa de calor de categorías por cadena con qué tan seguido cada una tiene el precio más bajo"
-                  width="1650"
-                  height="1032"
-                  loading="lazy"
-                />
-              </a>
-            </li>
-            <li>
-              <a class="captura" href="https://precios-sepa-api-803135877045.us-central1.run.app/mismo-producto" target="_blank" rel="noreferrer">
-                <span class="barra" aria-hidden="true"><i></i><i></i><i></i><b>Mismo producto, todas las cadenas</b></span>
-                <img
-                  src="img/changuito-mismo-producto.png"
-                  alt="Mismo producto: el precio de la Coca Cola zero de 2,25 litros en 14 cadenas, de 4.775 pesos en Maxi a 6.150 en La Anónima"
-                  width="1650"
-                  height="1032"
-                  loading="lazy"
-                />
-              </a>
-            </li>
-            <li>
-              <a class="captura" href="https://precios-sepa-api-803135877045.us-central1.run.app/inflacion" target="_blank" rel="noreferrer">
-                <span class="barra" aria-hidden="true"><i></i><i></i><i></i><b>Inflación: cuánto aporta cada categoría</b></span>
-                <img
-                  src="img/changuito-inflacion.png"
-                  alt="Inflación: las cifras del mes y la cascada con los puntos que aporta cada categoría a la variación de la canasta básica"
-                  width="1650"
-                  height="1032"
-                  loading="lazy"
-                />
-              </a>
-            </li>
-          </ul>
-        </div>
+        <ul class="galeria">
+          <li>
+            <a class="captura" href="https://precios-sepa-api-803135877045.us-central1.run.app" target="_blank" rel="noreferrer">
+              <img src="img/app-inicio.png" alt="Changuito, Inicio: la oferta del día en el barrio y la promo bancaria de hoy" width="780" height="1688" loading="lazy" />
+              <b>Inicio</b>
+            </a>
+          </li>
+          <li>
+            <a class="captura" href="https://precios-sepa-api-803135877045.us-central1.run.app/ofertas" target="_blank" rel="noreferrer">
+              <img src="img/app-ofertas.png" alt="Changuito, Ofertas cerca: ofertas de los súper cercanos, por rubro" width="780" height="1688" loading="lazy" />
+              <b>Ofertas cerca</b>
+            </a>
+          </li>
+          <li>
+            <a class="captura" href="https://precios-sepa-api-803135877045.us-central1.run.app/lista" target="_blank" rel="noreferrer">
+              <img src="img/app-lista.png" alt="Changuito, Mi compra: qué súper conviene para la lista y cuánto sale" width="780" height="1688" loading="lazy" />
+              <b>Mi compra</b>
+            </a>
+          </li>
+          <li>
+            <a class="captura" href="https://precios-sepa-api-803135877045.us-central1.run.app/gastos" target="_blank" rel="noreferrer">
+              <img src="img/app-gastos.png" alt="Changuito, Gastos: lo gastado y lo ahorrado en el mes, con datos de ejemplo" width="780" height="1688" loading="lazy" />
+              <b>Gastos</b>
+            </a>
+          </li>
+          <li>
+            <a class="captura" href="https://precios-sepa-api-803135877045.us-central1.run.app/fitness" target="_blank" rel="noreferrer">
+              <img src="img/app-fitness.png" alt="Changuito, Fitness: las comidas del día con un ayudante" width="780" height="1688" loading="lazy" />
+              <b>Fitness</b>
+            </a>
+          </li>
+          <li>
+            <a class="captura" href="https://precios-sepa-api-803135877045.us-central1.run.app/quien-gana" target="_blank" rel="noreferrer">
+              <img src="img/app-mas-barato.png" alt="Changuito, Más barato: la cadena que gana en más categorías" width="780" height="1688" loading="lazy" />
+              <b>Más barato</b>
+            </a>
+          </li>
+        </ul>
 
         <section class="resuelto" aria-labelledby="changuito-resuelto">
           <h4 id="changuito-resuelto">Lo que resolví</h4>
@@ -156,9 +144,9 @@
               Si un día no llegan datos, los recupera al siguiente, y avisa por mail cuando algo se atrasa de verdad.
             </li>
             <li>
-              <strong>Una IA que interpreta, un código que cuenta</strong>
-              Describís qué comprás con tus palabras y el sitio arma tu canasta y la cotiza con precios reales de tu
-              zona.
+              <strong>De tablero a app que se usa</strong>
+              Empezó como un sitio para consultar precios y hoy arma la compra: ofertas cerca, qué súper conviene y
+              el carrito listo en la web del súper.
             </li>
           </ul>
           <ul class="stack" aria-label="Tecnologías">
@@ -169,6 +157,8 @@
             <li>React</li>
             <li>GitHub Actions</li>
             <li>Cloud Run</li>
+            <li>Firebase</li>
+            <li>Gemini</li>
           </ul>
         </section>
       </article>

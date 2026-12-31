@@ -197,12 +197,20 @@ ul {
 
 .galeria {
   display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 14px;
-  margin-top: 36px;
+  margin: 36px 0 0;
+  padding: 0;
+  list-style: none;
 }
 
-/* La captura va en un marco de navegador: deja claro que es un sitio que anda,
-   no un mockup. */
+@media (min-width: 640px) {
+  .galeria {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+/* Capturas de celular, tal como se ve la app publicada. */
 .captura {
   display: block;
   border: 1px solid var(--linea-fuerte);
@@ -224,63 +232,16 @@ ul {
 
 .captura img {
   width: 100%;
+  height: auto;
 }
 
-.barra {
-  display: flex;
-  align-items: center;
-  gap: 6px;
+.captura b {
+  display: block;
   padding: 9px 12px;
-  border-bottom: 1px solid var(--linea);
-  background: var(--papel-hundido);
-}
-
-.barra i {
-  flex: none;
-  width: 9px;
-  height: 9px;
-  border-radius: 50%;
-  background: var(--linea-fuerte);
-}
-
-.barra b {
-  margin-left: 8px;
+  border-top: 1px solid var(--linea);
   font-size: 12px;
   font-weight: 500;
   color: var(--tinta-media);
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
-
-.miniaturas {
-  display: grid;
-  gap: 14px;
-}
-
-@media (min-width: 640px) {
-  .miniaturas {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-}
-
-.miniaturas .barra {
-  padding: 7px 10px;
-}
-
-.miniaturas .barra i {
-  width: 7px;
-  height: 7px;
-}
-
-.miniaturas .barra b {
-  margin-left: 6px;
-}
-
-.miniaturas img {
-  aspect-ratio: 16 / 10;
-  object-fit: cover;
-  object-position: top left;
 }
 
 .resuelto {
